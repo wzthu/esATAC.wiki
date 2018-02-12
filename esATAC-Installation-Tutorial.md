@@ -67,15 +67,23 @@ biocLite("esATAC")
 **Note**:If you encounter error during installing esATAC, please reinstall the error package.
 
 ## MAC OS
-&emsp;We test the esATAC installation under macOS Sierra version 10.12.6.
+&emsp;We test the esATAC installation under macOS Sierra 10.12.6.
 
 **step1**: install the latest *R* , *Rstudio* (optional).  
-&emsp;Download [R](https://www.r-project.org/) (R-3.4.*.pkg), [Rstudio](https://www.rstudio.com/) (RStudio.*.dmg). They can be installed easily on windows.
 
-**Note**: If possible, please install R and Rtools in the default pathway, we found that the customized pathway would cause error when using Rtools to compile C/C++ code. Remeber to add Rtools to environment variables (you can choose this option during the installation).
+&emsp;Download [R](https://www.r-project.org/) (R-3.4.\*.pkg), [Rstudio](https://www.rstudio.com/) (RStudio.\*.dmg). They can be installed easily on macOS .
 
-**step2**: install *Java* and add Java to environment variables.
+
+**step2**: install *Java*
+ 
 Download [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and install it.  
+
+If the java virtue machine dynamic library does not exist in `/usr/local/lib`, you may try to create link like this:
+
+```
+sudo ln -f -s $(/usr/libexec/java_home)/lib/server/libjvm.dylib /usr/local/lib
+```
+The path of `libjvm.dylib` may need to be revised according to your own machine.
 
 **step3**: install *esATAC*.
 &emsp;Open your Rstudio and type the following command.
