@@ -1,3 +1,5 @@
+We recommend to use this package in RStudio with R (version>3.4). Or you have to install [pandoc](https://pandoc.org/) yourself if you use R terminal.
+
 ## Linux
 
 &emsp;We test the esATAC installation under ubuntu 16.0.4.
