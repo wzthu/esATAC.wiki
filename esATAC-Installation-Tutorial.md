@@ -1,4 +1,4 @@
-### Linux
+## Linux
 
 &emsp;We test the esATAC installation under ubuntu 16.0.4.
 
@@ -46,7 +46,7 @@ biocLite("esATAC")
 ```
 &emsp;Now, you can have a nap and wait for the accomplishment of installation.
 
-### Windows 
+## Windows 
 &emsp;We test the esATAC installation under Win10 education version 1703.
 
 **step1**: install the latest *R* , *Rstudio* (optional) and *Rtools*.  
@@ -66,5 +66,22 @@ biocLite("esATAC")
 &emsp;Now, wait for the accomplishment of installation.  
 **Note**:If you encounter error during installing esATAC, please reinstall the error package.
 
-### MAC OS
+## MAC OS
+&emsp;We test the esATAC installation under macOS Sierra version 10.12.6.
 
+**step1**: install the latest *R* , *Rstudio* (optional).  
+&emsp;Download [R](https://www.r-project.org/) (R-3.4.*.pkg), [Rstudio](https://www.rstudio.com/) (RStudio.*.dmg). They can be installed easily on windows.
+
+**Note**: If possible, please install R and Rtools in the default pathway, we found that the customized pathway would cause error when using Rtools to compile C/C++ code. Remeber to add Rtools to environment variables (you can choose this option during the installation).
+
+**step2**: install *Java* and add Java to environment variables.
+Download [Java SE](http://www.oracle.com/technetwork/java/javase/downloads/index.html) and install it.  
+
+**step3**: install *esATAC*.
+&emsp;Open your Rstudio and type the following command.
+```
+source("https://bioconductor.org/biocLite.R")
+biocLite("esATAC")
+```
+&emsp;Now, wait for the accomplishment of installation.  
+**Note**:If you encounter error during installing esATAC, please reinstall the error package.
