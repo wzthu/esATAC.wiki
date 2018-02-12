@@ -6,3 +6,11 @@
 [https://www.bioconductor.org/packages/release/bioc/html/esATAC.html](https://www.bioconductor.org/packages/release/bioc/html/esATAC.html)
 
 ## Installation tutorial
+[https://github.com/wzthu/esATAC/wiki/esATAC-Installation-Tutorial](https://github.com/wzthu/esATAC/wiki/esATAC-Installation-Tutorial)
+
+## Vignettes
+[https://www.bioconductor.org/packages/release/bioc/vignettes/esATAC/inst/doc/esATAC-Introduction.html](https://www.bioconductor.org/packages/release/bioc/vignettes/esATAC/inst/doc/esATAC-Introduction.html)
+
+
+## Reference Manual
+[https://www.bioconductor.org/packages/release/bioc/manuals/esATAC/man/esATAC.pdf](https://www.bioconductor.org/packages/release/bioc/manuals/esATAC/man/esATAC.pdf)
